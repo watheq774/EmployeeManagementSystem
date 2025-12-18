@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+.idea/
+*.rar
+*.zip
+.DS_Store
+Thumbs.db
